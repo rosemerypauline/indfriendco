@@ -1,8 +1,6 @@
 # Infriendco Website README
 
-Dec 7, 2026 · @Rosemery Pauline
-
-The Infriendco website introduces @infriendco, an international friendship community that fights loneliness and social disconnection among teens by building spaces for cross-cultural friendship.
+The Infriendco website introduces an international friendship community that fights loneliness and social disconnection among teens by building spaces for cross-cultural friendship.
 
 ## Overview
 
