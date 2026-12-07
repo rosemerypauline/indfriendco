@@ -1,4 +1,4 @@
-# Infriendco 
+# 💻 Infriendco 
 
 The Infriendco website introduces an international friendship community that fights loneliness and social disconnection among teens by building spaces for cross-cultural friendship.
 
@@ -11,7 +11,7 @@ The site has four pages in a black-and-white design and works on both phones and
 - **Handle:** @infriendco on Instagram.
 - **Support model:** peer-led support, not therapy.
 
-## Pages
+## 📖 Pages
 
 Every page shares the same top menu (Who we are? | Members | How we help? | Why we exist?) and the same footer with the copyright line. The logo in the top left returns to the home page.
 
