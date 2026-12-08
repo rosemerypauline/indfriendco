@@ -68,8 +68,6 @@ The website lives in the design Claude built
 ## 🎬 Demo
 https://github.com/user-attachments/assets/d8e64528-81db-4fae-b554-d74ca0b25c7d
 
-![Uploading infriendco-demo.gif…]()
-
 
 ## © Copyright
 © 2026 Infriendco. All rights reserved.
