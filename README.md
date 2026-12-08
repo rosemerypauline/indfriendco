@@ -2,7 +2,7 @@
 
 The Infriendco website introduces an international friendship community that fights loneliness and social disconnection among teens by building spaces for cross-cultural friendship.
 
-https://rosemerypauline.github.io/indfriendco/
+[https://rosemerypauline.github.io/infriendco/]
 
 ## Overview
 
