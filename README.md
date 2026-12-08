@@ -65,6 +65,10 @@ The website lives in the design Claude built
 - **Sharing:** the site is private until it is shared from the page's Share menu.
 - **Not yet done:** a custom domain, a contact form, and the official platform logos (send the logo files if you want them added).
 
+## 🎬 Demo
+
+
+
 ## © Copyright
 © 2026 Infriendco. All rights reserved.
 
