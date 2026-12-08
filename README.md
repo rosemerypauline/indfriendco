@@ -66,7 +66,9 @@ The website lives in the design Claude built
 - **Not yet done:** a custom domain, a contact form, and the official platform logos (send the logo files if you want them added).
 
 ## 🎬 Demo
+https://github.com/user-attachments/assets/d8e64528-81db-4fae-b554-d74ca0b25c7d
 
+![Uploading infriendco-demo.gif…]()
 
 
 ## © Copyright
