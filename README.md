@@ -64,3 +64,8 @@ The website lives in the design Claude built
 - **Instagram link:** built from the @infriendco handle. Replace it if the profile address differs.
 - **Sharing:** the site is private until it is shared from the page's Share menu.
 - **Not yet done:** a custom domain, a contact form, and the official platform logos (send the logo files if you want them added).
+
+## © Copyright
+© 2026 Infriendco. All rights reserved.
+
+This repository is public only so the website can be hosted on GitHub Pages. The code, design, text, logo, images and videos may not be copied, modified or reused without written permission from Infriendco.
