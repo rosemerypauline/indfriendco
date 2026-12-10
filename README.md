@@ -6,7 +6,7 @@ The Infriendco website introduces an international friendship community that fig
 
 ## Overview
 
-The site has four pages in a black-and-white design and works on both phones and laptops. It tells visitors who Infriendco is, where members are based, how the community helps, and why it exists. It also gives them links to join on Discord, WhatsApp, Spotify and Instagram.
+The site has four pages in a black-and-white design and works on both phones and laptops. It tells visitors who Infriendco is, where members are based, how the community helps, and why it exists. It also gives them links to join on Discord, Spotify and Instagram.
 
 - **Audience:** teens looking for friends from other countries and cultures.
 - **Name:** Infriendco, short for International Friendship Community.
@@ -26,13 +26,12 @@ Every page shares the same top menu (Who we are? | Members | How we help? | Why 
 
 ## Community links
 
-The home page has four buttons under the description. Each opens in a new tab. A small QR code beside them opens the Instagram profile.
+The home page has three buttons under the description. Each opens in a new tab. A small QR code beside them opens the Instagram profile.
 
 | Platform | Link |
 | --- | --- |
 | Discord | [discord.gg/rB4pFfyVn](https://discord.gg/rB4pFfyVn) |
 | Spotify | [Infriendco playlist](https://open.spotify.com/playlist/25Pw00giPHf5aFEG1TahXD?si=83368e5ad04d47f9) |
-| WhatsApp | [Group chat invite](#) |
 | Instagram | [instagram.com/infriendco](https://www.instagram.com/infriendco/) (the address is built from the @infriendco handle) |
 
 ## Design and media
