@@ -51,7 +51,7 @@ The design follows the original Infriendco slides: white text on black, bold upp
 The website lives in the design Claude built 
 
 1. **Change words:** double-click the text on the page and type over it, or ask Claude to rewrite it.
-2. **Change a link:** send Claude the new Discord, WhatsApp, Spotify or Instagram address and ask it to update the button.
+2. **Change a link:** send Claude the new Discord, Spotify or Instagram address and ask it to update the button.
 3. **Replace the video:** send Claude the new video file (MP4 works best) and ask it to swap it on the home page.
 4. **Add or change members:** ask Claude to add or fix a country in the Members word cloud.
 5. **Add a page:** tell Claude the page name and what it should say, and it will add it to the top menu on every page.
